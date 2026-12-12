@@ -1,0 +1,23 @@
+/* Open Sans, served from the local /assets/fonts folder.
+   The variable font covers weights 300–800 and widths 75%–100% (condensed to normal).
+   OpenSans-Regular.ttf is the fallback for browsers that can't load the variable font. */
+@font-face {
+  font-family: "Open Sans";
+  src:
+    url("../assets/fonts/Open_Sans/OpenSans-VariableFont_wdth,wght.ttf") format("truetype"),
+    url("../assets/fonts/Open_Sans/OpenSans-Regular.ttf") format("truetype");
+  font-weight: 300 800;
+  font-stretch: 75% 100%;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Italic: same weight and width ranges as the upright font above. */
+@font-face {
+  font-family: "Open Sans";
+  src: url("../assets/fonts/Open_Sans/OpenSans-Italic-VariableFont_wdth,wght.ttf") format("truetype");
+  font-weight: 300 800;
+  font-stretch: 75% 100%;
+  font-style: italic;
+  font-display: swap;
+}
