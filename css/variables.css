@@ -1,0 +1,31 @@
+:root {
+  --main-bg-color: #1268ff;
+  --primary-button-bg-hover-color: #005dff;
+  --primary-list-element-bg-color: #d2e3ff;
+  --secondary-list-element-bg-color: #e3eeff;
+  --primary-active-bg-color: #ffffff;
+  --required-field-color: #e60026;
+  --badge-color-one: #6e52ff;
+  --badge-color-two: #ffa35e;
+  --badge-color-three: #ffe62b;
+  --badge-color-four: #00bee8;
+  --badge-color-five: #ff5eb3;
+  --badge-color-six: #ffbb2b;
+  --badge-color-seven: #ff745e;
+  --badge-color-eight: #c3ff2b;
+  --badge-color-nine: #ff7a00;
+  --badge-color-ten: #1fd7c1;
+  --badge-color-eleven: #0038ff;
+  --badge-color-twelve: #ffc701;
+  --badge-color-thirteen: #9327ff;
+  --badge-color-fourteen: #fc71ff;
+  --badge-color-fifteen: #ff4646;
+  --badge-border-width: 2px;
+  --badge-border: var(--badge-border-width) solid var(--primary-active-bg-color);
+  --font-family: "Open Sans", Arial, sans-serif;
+  --fw-regular: 400;
+  --fs-base: 16px;
+  --fs-lg: 20px;
+  --fs-xl: 28px;
+  --lh-tight: 1.2;
+}
