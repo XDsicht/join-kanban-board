@@ -22,12 +22,6 @@
   --badge-color-fifteen: #ff4646;
   --badge-border-width: 2px;
   --badge-border: var(--badge-border-width) solid var(--primary-active-bg-color);
-  --font-family: "Open Sans", Arial, sans-serif;
-  --fw-regular: 400;
-  --fs-base: 16px;
-  --fs-lg: 20px;
-  --fs-xl: 28px;
-  --lh-tight: 1.2;
   --app-bg-color: #f0f0f0;
   --progress-bg-color: #f4f4f4;
   --placeholder-bg-color: #e7e7e7;
@@ -84,4 +78,17 @@
   --avatar-size: 42px;
   --fab-size: 64px;
   --breakpoint-mobile: 428px;
+  --font-family: "Open Sans", Arial, sans-serif;
+  --fw-regular: 400;
+  --fs-base: 16px;
+  --fs-lg: 20px;
+  --fs-xl: 28px;
+  --lh-tight: 1.2;
+  --intro-delay: 0.5s;
+  --intro-duration: 0.8s;
+  --header-pad-x: var(--space-16);
+  --header-pad-y: var(--space-20);
+  --logo-w: 64px;
+  --logo-h: 78px;
+  --logo-start-scale: 1.5;
 }

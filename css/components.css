@@ -1,0 +1,111 @@
+/* Card (login, signup) */
+.card {
+  width: 100%;
+  max-width: 420px;
+  padding: var(--space-32) var(--space-24);
+  border-radius: var(--radius-2xl);
+  background-color: var(--primary-active-bg-color);
+  box-shadow: var(--shadow-card);
+}
+
+.card__title {
+  color: var(--text-color);
+  font-size: var(--fs-4xl);
+  font-weight: var(--fw-bold);
+  line-height: var(--lh-tight);
+  text-align: center;
+}
+
+/* "Not a Join user? Sign up" line */
+.card__switch {
+  color: var(--text-color);
+  font-size: var(--fs-base);
+}
+
+/* Form inside a card */
+.card-form__field {
+  position: relative;
+  display: block;
+}
+
+/* Field icon on the right. The SVG is used as a mask, so its color comes from --icon-color */
+.card-form__field::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  right: var(--space-16);
+  width: var(--space-24);
+  height: var(--space-24);
+  translate: 0 -50%;
+  background-color: var(--icon-color);
+  mask: center / contain no-repeat;
+  pointer-events: none;
+}
+
+.card-form__field--email::after {
+  mask-image: url("/assets/icons/mail_icon.svg");
+}
+
+.card-form__field--password::after {
+  mask-image: url("/assets/icons/lock_icon.svg");
+}
+
+.card-form__input {
+  width: 100%;
+  height: var(--input-height);
+  /* Right padding leaves room for the icon: gap + icon + gap */
+  padding: 0 calc(var(--space-16) * 2 + var(--space-24)) 0 var(--space-16);
+  border: var(--input-border);
+  border-radius: var(--radius-md);
+  font: inherit;
+  font-size: var(--fs-base);
+  color: var(--text-color);
+}
+
+.card-form__input:focus-visible {
+  outline: var(--badge-border-width) solid var(--main-bg-color);
+  outline-offset: 0;
+  border-color: var(--main-bg-color);
+}
+
+/* Extra space between the inputs and the buttons */
+.card-form__submit {
+  margin-top: var(--space-16);
+}
+
+/* Buttons (also used on links). Centring comes from the flex-center class in the HTML */
+.btn {
+  height: var(--button-height);
+  padding: 0 var(--space-24);
+  border: var(--border-width) solid var(--main-bg-color);
+  border-radius: var(--radius-sm);
+  font: inherit;
+  font-size: var(--fs-lg);
+  font-weight: var(--fw-bold);
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.btn:focus-visible {
+  outline: var(--badge-border-width) solid var(--text-color);
+  outline-offset: var(--badge-border-width);
+}
+
+.btn--primary {
+  background-color: var(--main-bg-color);
+  color: var(--primary-active-bg-color);
+}
+
+.btn--primary:hover {
+  background-color: var(--primary-button-bg-hover-color);
+  border-color: var(--primary-button-bg-hover-color);
+}
+
+.btn--secondary {
+  background-color: var(--primary-active-bg-color);
+  color: var(--main-bg-color);
+}
+
+.btn--secondary:hover {
+  background-color: var(--secondary-list-element-bg-color);
+}

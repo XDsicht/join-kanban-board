@@ -1,22 +1,55 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <link rel="icon" type="icon" href="/assets/icons/favicon.png" />
   <link rel="stylesheet" href="/css/fonts.css" />
   <link rel="stylesheet" href="/css/variables.css" />
+  <link rel="stylesheet" href="/css/reset.css" />
+  <link rel="stylesheet" href="/css/style.css" />
+  <link rel="stylesheet" href="/css/components.css" />
   <title>Join Kanban Board</title>
 </head>
-<body>
-  <header>
 
+<body class="flex-column">
+  <header>
+    <a class="header__logo" href="/">
+      <img src="/assets/img/logo_blue.svg" alt="Join Logo" />
+    </a>
   </header>
 
-<main>
-  
-</main>
-  <footer>
+  <main class="flex-center">
+    <section class="card flex-column gap-32" aria-labelledby="card-title">
+      <h1 id="card-title" class="card__title">Log In</h1>
+
+      <form class="card-form flex-column gap-16">
+        <label class="card-form__field card-form__field--email">
+          <input id="form-email" class="card-form__input" type="email" name="email"
+            placeholder="Email" aria-label="Email" autocomplete="email" required />
+        </label>
+
+        <label class="card-form__field card-form__field--password">
+          <input id="form-password" class="card-form__input" type="password" name="password"
+            placeholder="Password" aria-label="Password" autocomplete="current-password" required />
+        </label>
+
+        <button type="submit" class="btn btn--primary card-form__submit flex-center">Log In</button>
+        <button type="button" class="btn btn--secondary flex-center">Guest Log In</button>
+      </form>
+
+      <p class="card__switch flex-center flex-wrap gap-16">
+        Not a Join user?
+        <a href="/signup.html" class="btn btn--primary flex-center">Sign up</a>
+      </p>
+    </section>
+  </main>
+
+  <footer class="flex-center gap-24">
+    <a href="/privacy-policy.html" class="footer__link">Privacy Policy</a>
+    <a href="/legal-notice.html" class="footer__link">Legal Notice</a>
   </footer>
 </body>
+
 </html>
