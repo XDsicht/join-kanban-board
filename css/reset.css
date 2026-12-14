@@ -10,3 +10,11 @@
    display: block;
    max-width: 100%;
  }
+
+ /* Form elements don't inherit the font by default; this makes them use Open Sans like everything else */
+ input,
+ button,
+ textarea,
+ select {
+   font: inherit;
+ }

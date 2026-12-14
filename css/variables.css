@@ -84,11 +84,13 @@
   --fs-lg: 20px;
   --fs-xl: 28px;
   --lh-tight: 1.2;
-  --intro-delay: 0.5s;
-  --intro-duration: 0.8s;
+  --intro-delay: 200ms;
+  --intro-duration: 300ms;
   --header-pad-x: var(--space-16);
   --header-pad-y: var(--space-20);
   --logo-w: 64px;
   --logo-h: 78px;
   --logo-start-scale: 1.5;
+  --card-w: 396px;
+  --card-h: 469px;
 }

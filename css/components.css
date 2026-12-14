@@ -1,8 +1,8 @@
-/* Card (login, signup) */
 .card {
   width: 100%;
-  max-width: 420px;
-  padding: var(--space-32) var(--space-24);
+  max-width: var(--card-w);
+  min-height: var(--card-h);
+  padding: var(--space-32) var(--space-16);
   border-radius: var(--radius-2xl);
   background-color: var(--primary-active-bg-color);
   box-shadow: var(--shadow-card);
@@ -16,27 +16,33 @@
   text-align: center;
 }
 
-/* "Not a Join user? Sign up" line */
-.card__switch {
+.card__title::after {
+  content: "";
+  width: 88px;
+  height: 3px;
+  background-color: var(--main-bg-color);
+}
+
+.signup-prompt {
   color: var(--text-color);
-  font-size: var(--fs-base);
+  font-size: var(--fs-md);
 }
 
-/* Form inside a card */
 .card-form__field {
-  position: relative;
-  display: block;
+  border-bottom: var(--input-border);
 }
 
-/* Field icon on the right. The SVG is used as a mask, so its color comes from --icon-color */
+.card-form__field:focus-within {
+  border-bottom-color: var(--main-bg-color);
+  box-shadow: 0 var(--border-width) 0 var(--main-bg-color);
+}
+
 .card-form__field::after {
   content: "";
-  position: absolute;
-  top: 50%;
-  right: var(--space-16);
+  flex-shrink: 0;
   width: var(--space-24);
   height: var(--space-24);
-  translate: 0 -50%;
+  margin-right: var(--space-16);
   background-color: var(--icon-color);
   mask: center / contain no-repeat;
   pointer-events: none;
@@ -51,37 +57,39 @@
 }
 
 .card-form__input {
-  width: 100%;
+  flex: 1;
+  min-width: 0;
   height: var(--input-height);
-  /* Right padding leaves room for the icon: gap + icon + gap */
-  padding: 0 calc(var(--space-16) * 2 + var(--space-24)) 0 var(--space-16);
-  border: var(--input-border);
-  border-radius: var(--radius-md);
-  font: inherit;
+  padding: 0 0 0 var(--space-16);
+  border: none;
+  background: transparent;
   font-size: var(--fs-base);
   color: var(--text-color);
 }
 
-.card-form__input:focus-visible {
-  outline: var(--badge-border-width) solid var(--main-bg-color);
-  outline-offset: 0;
-  border-color: var(--main-bg-color);
+.card-form__input::placeholder {
+  font-size: var(--fs-md);
 }
 
-/* Extra space between the inputs and the buttons */
-.card-form__submit {
+.card-form__input:focus-visible {
+  outline: none;
+}
+
+.card-form__actions {
   margin-top: var(--space-16);
 }
 
-/* Buttons (also used on links). Centring comes from the flex-center class in the HTML */
+.card-form__actions > .btn {
+  width: 180px;
+}
+
 .btn {
   height: var(--button-height);
   padding: 0 var(--space-24);
   border: var(--border-width) solid var(--main-bg-color);
   border-radius: var(--radius-sm);
-  font: inherit;
   font-size: var(--fs-lg);
-  font-weight: var(--fw-bold);
+  font-weight: var(--fw-regular);
   text-decoration: none;
   cursor: pointer;
 }
@@ -102,8 +110,10 @@
 }
 
 .btn--secondary {
+  border-color: var(--menu-color);
   background-color: var(--primary-active-bg-color);
-  color: var(--main-bg-color);
+  color: var(--menu-color);
+  font-size: var(--fs-md);
 }
 
 .btn--secondary:hover {

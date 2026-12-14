@@ -25,7 +25,6 @@ header {
 
 main {
   flex: 1;
-  padding: var(--space-16);
 }
 
 footer {
@@ -33,7 +32,9 @@ footer {
 }
 
 .footer__link {
+  padding: var(--space-8);
   color: var(--secondary-color);
+  font-size: var(--fs-base);
   text-decoration: none;
 }
 
@@ -41,7 +42,6 @@ footer {
   color: var(--main-bg-color);
 }
 
-/* Flex utilities: combine a layout class with a gap class, e.g. class="flex-column gap-16" */
 .flex {
   display: flex;
 }
@@ -63,6 +63,14 @@ footer {
   align-items: center;
 }
 
+.justify-between {
+  justify-content: space-between;
+}
+
+.justify-evenly {
+  justify-content: space-evenly;
+}
+
 .flex-wrap {
   flex-wrap: wrap;
 }
@@ -73,6 +81,10 @@ footer {
 
 .gap-16 {
   gap: var(--space-16);
+}
+
+.gap-20 {
+  gap: var(--space-20);
 }
 
 .gap-24 {
@@ -98,7 +110,6 @@ footer {
   height: 100%;
 }
 
-/* White logo over the blue one, fades out */
 .header__logo::after {
   content: "";
   position: absolute;
